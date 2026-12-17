@@ -1,3 +1,5 @@
+/*package entity;
+
 public class AssuranceHabitat extends Assurance{
 
 
@@ -24,7 +26,7 @@ public class AssuranceHabitat extends Assurance{
 
     @Override
     public String toString() {
-        return "AssuranceHabitat{" +
+        return "entity.AssuranceHabitat{" +
                 "adresse='" + adresse + '\'' +
                 ", superficie=" + superficie +
                 ", nomClient='" + nomClient + '\'' +
@@ -38,3 +40,4 @@ public class AssuranceHabitat extends Assurance{
         return superficie*montant;
     }
 }
+*/

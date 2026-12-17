@@ -1,6 +1,9 @@
-public abstract class Assurance {
+package entity;
+
+public class Assurance {
 
     //attributs
+    protected int id;
     protected String nomClient;
     protected String numero;
     protected int montant;
@@ -21,6 +24,14 @@ public abstract class Assurance {
 
 
     //methodes
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
 
     public void setNomClient(String nomClient){
         this.nomClient = nomClient;
@@ -52,7 +63,7 @@ public abstract class Assurance {
 
     @Override
     public String toString() {
-        return "Assurance{" +
+        return "entity.Assurance{" +
                 "nomClient='" + nomClient + '\'' +
                 ", numero='" + numero + '\'' +
                 ", montant=" + montant +
@@ -60,6 +71,6 @@ public abstract class Assurance {
     }
 
 
-    public abstract double calculPrime();
+    //public abstract double calculPrime();
 
 }
